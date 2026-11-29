@@ -5,13 +5,13 @@ import SectionHeader from "./SectionHeader";
 
 const roles = [
   {
-    title: "Cybersecurity Engineer",
+    title: "Cybersecurity Engineer II",
     company: "Travelers",
     date: "May 2023 – Present",
     bullets: [
-      "Part of the Encryption and PKI area, handling automation with Terraform, Python, JavaScript, and AWS",
+      "Automate encryption and PKI workflows with Terraform, Python, JavaScript, and AWS",
       "Build solutions using QLIK, Snowflake, Databricks, HashiCorp Vault, Venafi, Wiz, and Tenable",
-      "Focused on AI and AI development",
+      "Focus on AI development",
     ],
   },
   {

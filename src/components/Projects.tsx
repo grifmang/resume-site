@@ -5,6 +5,13 @@ import SectionHeader from "./SectionHeader";
 
 const projects = [
   {
+    title: "Does P Equal NP?",
+    description:
+      "Interactive timeline and evidence review of November 2026 claims about AI breaking encryption, with analysis of what those claims mean for deployed cryptography.",
+    tags: ["P vs NP", "Cryptography", "PKI"],
+    live: "https://doespequalnp.com",
+  },
+  {
     title: "Is This Normal?",
     description:
       "AI-powered pipeline for surfacing political claims, gathering evidence from news, RSS, Congress, courts, and Reddit, then publishing structured fact-check pages.",
@@ -63,14 +70,16 @@ function ProjectCard({
 
         {/* Links */}
         <div className="flex gap-4 text-sm font-[family-name:var(--font-jetbrains-mono)]">
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-foreground/50 hover:text-terminal-green transition-colors"
-          >
-            [github]
-          </a>
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-foreground/50 hover:text-terminal-green transition-colors"
+            >
+              [github]
+            </a>
+          )}
           {project.live && (
             <a
               href={project.live}

@@ -18,9 +18,8 @@ export default function About() {
         <SectionHeader command="cat about.md" />
         <div className="space-y-4 text-foreground/80 text-lg leading-relaxed border-l-2 border-terminal-green/30 pl-6">
           <p>
-            With over 17 years of IT experience, I am a passionate and proficient
-            Cybersecurity Engineer at Travelers, one of the largest providers of
-            property and casualty insurance in the US.
+            I&apos;m a Cybersecurity Engineer II at Travelers with over 17 years
+            of IT experience.
           </p>
           <p>
             My mission is to ensure the security and compliance of Travelers

@@ -13,13 +13,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Tim Griffith | Senior Cybersecurity Engineer",
+  title: "Tim Griffith | Cybersecurity Engineer II",
   description:
-    "Senior Cybersecurity Engineer specializing in PKI automation, cloud security, and AI. 17+ years of IT experience.",
+    "Cybersecurity Engineer II at Travelers specializing in PKI automation, cloud security, and AI. 17+ years of IT experience.",
   openGraph: {
-    title: "Tim Griffith | Senior Cybersecurity Engineer",
+    title: "Tim Griffith | Cybersecurity Engineer II",
     description:
-      "Senior Cybersecurity Engineer specializing in PKI automation, cloud security, and AI.",
+      "Cybersecurity Engineer II at Travelers specializing in PKI automation, cloud security, and AI.",
     type: "website",
   },
 };
