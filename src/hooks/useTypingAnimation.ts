@@ -15,11 +15,10 @@ export function useTypingAnimation(lines: TypingLine[], charDelay = 50) {
   const [currentLine, setCurrentLine] = useState(0);
   const [currentChar, setCurrentChar] = useState(0);
   const [showingOutput, setShowingOutput] = useState(false);
-  const [complete, setComplete] = useState(false);
+  const complete = currentLine >= lines.length;
 
   useEffect(() => {
-    if (currentLine >= lines.length) {
-      setComplete(true);
+    if (complete) {
       return;
     }
 
@@ -68,7 +67,7 @@ export function useTypingAnimation(lines: TypingLine[], charDelay = 50) {
       }, line.commandDelay || 500);
       return () => clearTimeout(timeout);
     }
-  }, [currentLine, currentChar, showingOutput, lines, charDelay]);
+  }, [complete, currentLine, currentChar, showingOutput, lines, charDelay]);
 
   return { displayedLines, complete };
 }
